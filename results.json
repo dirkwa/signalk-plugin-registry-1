@@ -4529,6 +4529,46 @@
         ],
         "test_status": "passing"
       }
+    },
+    "2.38.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:32:49.738Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [
+          "use",
+          "getPluginsList"
+        ],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 100,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "passing"
+      }
     }
   },
   "bt-sensors-plugin-sk": {
@@ -4576,10 +4616,10 @@
     },
     "1.4.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:02:15.238Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-12-27T08:37:14.358Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activation_error": "start() timeout",
@@ -6600,13 +6640,13 @@
     },
     "2.3.0": {
       "server@stable": {
-        "tested": "2026-12-26T08:29:28.800Z",
+        "tested": "2026-12-27T08:35:00.626Z",
         "triggered_by": "schema_change",
         "node_version": "24",
         "server_version": "2.38.2",
         "installs": true,
         "loads": false,
-        "load_error": "EACCES, Permission denied: '/tmp/sk-source-MwQOni'",
+        "load_error": "EACCES, Permission denied: '/tmp/sk-source-2IH8SY'",
         "activates": false,
         "detected_providers": [],
         "unstubbed_accesses": [],
@@ -6626,16 +6666,16 @@
   "signalk-bluetooth-scanner": {
     "1.2.7": {
       "server@stable": {
-        "tested": "2026-12-03T00:16:28.055Z",
-        "triggered_by": "server_version_change",
+        "tested": "2026-12-27T08:35:36.221Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
-        "activation_error": "Cannot find module '../build/Release/bluetooth_hci_socket.node'\nRequire stack:\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/bluetooth-hci-socket/lib/native.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/bluetooth-hci-socket/index.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/noble/lib/hci-socket/hci.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/noble/lib/hci-socket/bindings.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/noble/lib/resolve-bindings.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/noble/with-custom-binding.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/noble/index.js\n- /tmp/sk-registry-OBeN8f/node_modules/signalk-bluetooth-scanner/plugin/index.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-sandboxed.js",
+        "activation_error": "Cannot find module '../build/Release/bluetooth_hci_socket.node'\nRequire stack:\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/bluetooth-hci-socket/lib/native.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/bluetooth-hci-socket/index.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/noble/lib/hci-socket/hci.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/noble/lib/hci-socket/bindings.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/noble/lib/resolve-bindings.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/noble/with-custom-binding.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/noble/index.js\n- /tmp/sk-registry-IeORiB/node_modules/signalk-bluetooth-scanner/plugin/index.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-sandboxed.js",
         "activates": false,
         "activates_without_config": false,
-        "activation_without_config_error": "Cannot find module '../build/Release/bluetooth_hci_socket.node'\nRequire stack:\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/bluetooth-hci-socket/lib/native.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/bluetooth-hci-socket/index.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/noble/lib/hci-socket/hci.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/noble/lib/hci-socket/bindings.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/noble/lib/resolve-bindings.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/noble/with-custom-binding.js\n- /tmp/sk-registry-OBeN8f/node_modules/@abandonware/noble/index.js\n- /tmp/sk-registry-OBeN8f/node_modules/signalk-bluetooth-scanner/plugin/index.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-sandboxed.js",
+        "activation_without_config_error": "Cannot find module '../build/Release/bluetooth_hci_socket.node'\nRequire stack:\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/bluetooth-hci-socket/lib/native.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/bluetooth-hci-socket/index.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/noble/lib/hci-socket/hci.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/noble/lib/hci-socket/bindings.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/noble/lib/resolve-bindings.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/noble/with-custom-binding.js\n- /tmp/sk-registry-IeORiB/node_modules/@abandonware/noble/index.js\n- /tmp/sk-registry-IeORiB/node_modules/signalk-bluetooth-scanner/plugin/index.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-sandboxed.js",
         "detected_providers": [],
         "unstubbed_accesses": [],
         "has_schema": true,
@@ -8895,6 +8935,43 @@
       "server@stable": {
         "tested": "2026-12-26T08:31:25.333Z",
         "triggered_by": "stale",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 100,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "passing"
+      }
+    },
+    "1.49.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:32:08.827Z",
+        "triggered_by": "plugin_version_change",
         "node_version": "24",
         "server_version": "2.38.2",
         "installs": true,
@@ -12127,6 +12204,50 @@
         ],
         "test_status": "passing"
       }
+    },
+    "3.10.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:32:15.564Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [
+          "resources"
+        ],
+        "unstubbed_accesses": [
+          "get",
+          "post",
+          "delete"
+        ],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 100,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "has-providers",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "passing"
+      }
     }
   },
   "@yachteye/signalk-engineroom-plugin": {
@@ -12807,6 +12928,43 @@
       "server@stable": {
         "tested": "2026-12-21T08:45:40.674Z",
         "triggered_by": "server_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 100,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "passing"
+      }
+    },
+    "2.0.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:34:11.598Z",
+        "triggered_by": "plugin_version_change",
         "node_version": "24",
         "server_version": "2.38.2",
         "installs": true,
@@ -16368,10 +16526,10 @@
     },
     "0.7.3": {
       "server@stable": {
-        "tested": "2026-12-04T03:03:46.963Z",
+        "tested": "2026-12-27T08:36:59.507Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -22096,10 +22254,10 @@
   "signalk-windjs-plugin": {
     "0.2.3": {
       "server@stable": {
-        "tested": "2026-12-03T00:16:19.748Z",
-        "triggered_by": "server_version_change",
+        "tested": "2026-12-27T08:34:52.740Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -24905,10 +25063,10 @@
   "@codekilo/signalk-twilio-notifications": {
     "1.0.1": {
       "server@stable": {
-        "tested": "2026-12-04T03:04:31.083Z",
+        "tested": "2026-12-27T08:37:28.197Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activation_error": "Cannot read properties of undefined (reading 'Sid')",
@@ -25518,10 +25676,10 @@
     },
     "0.0.2": {
       "server@stable": {
-        "tested": "2026-12-03T00:16:44.093Z",
-        "triggered_by": "server_version_change",
+        "tested": "2026-12-27T08:35:14.981Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -26210,10 +26368,10 @@
   "@codekilo/signalk-notify": {
     "1.0.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:07:09.004Z",
+        "tested": "2026-12-27T08:39:13.629Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activation_error": "Cannot read properties of undefined (reading 'forEach')",
@@ -26678,10 +26836,10 @@
   "signalk-nws-alerts": {
     "0.1.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:04:05.361Z",
+        "tested": "2026-12-27T08:36:59.754Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -29181,13 +29339,13 @@
   "signalk-meteogalicia-meteogram": {
     "0.1.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:04:42.962Z",
+        "tested": "2026-12-27T08:37:38.702Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": false,
-        "load_error": "Cannot find module 'express'\nRequire stack:\n- /tmp/sk-registry-dTa2Qn/node_modules/signalk-meteogalicia-meteogram/index.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-sandboxed.js",
+        "load_error": "Cannot find module 'express'\nRequire stack:\n- /tmp/sk-registry-M3AKHg/node_modules/signalk-meteogalicia-meteogram/index.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-sandboxed.js",
         "activates": false,
         "activates_without_config": false,
         "detected_providers": [],
@@ -31297,10 +31455,10 @@
     },
     "1.11.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:04:37.929Z",
+        "tested": "2026-12-27T08:37:42.177Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activation_error": "app.signalk.on is not a function",
@@ -32554,10 +32712,10 @@
     },
     "0.5.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:05:34.197Z",
+        "tested": "2026-12-27T08:38:16.379Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -35106,10 +35264,10 @@
     },
     "0.7.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:03:51.152Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-12-27T08:38:01.731Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -37673,10 +37831,10 @@
   "signalk-10axis-ros-imu": {
     "1.0.1": {
       "server@stable": {
-        "tested": "2026-12-04T03:03:29.084Z",
+        "tested": "2026-12-27T08:36:32.818Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -40587,10 +40745,10 @@
   "signalk-value-txt2num": {
     "0.4.2": {
       "server@stable": {
-        "tested": "2026-12-04T03:04:29.148Z",
+        "tested": "2026-12-27T08:37:14.216Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -40763,10 +40921,10 @@
   "@yachteye/signalk-ship2cloud-plugin": {
     "1.0.3": {
       "server@stable": {
-        "tested": "2026-12-04T03:06:39.737Z",
+        "tested": "2026-12-27T08:38:56.630Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -41731,13 +41889,13 @@
   "signalk-speedtest": {
     "1.0.0": {
       "server@stable": {
-        "tested": "2026-12-03T00:16:44.442Z",
-        "triggered_by": "server_version_change",
+        "tested": "2026-12-27T08:36:04.015Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": false,
-        "load_error": "Cannot find module '/tmp/sk-registry-qz0Lgz/node_modules/lzma-native/binding-v4.0.6-node-v137-linux-x64/lzma_native.node'\nRequire stack:\n- /tmp/sk-registry-qz0Lgz/node_modules/lzma-native/index.js\n- /tmp/sk-registry-qz0Lgz/node_modules/decompress-tarxz/index.js\n- /tmp/sk-registry-qz0Lgz/node_modules/speedtest-net/index.js\n- /tmp/sk-registry-qz0Lgz/node_modules/signalk-speedtest/index.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-sandboxed.js",
+        "load_error": "Cannot find module '/tmp/sk-registry-tLsECZ/node_modules/lzma-native/binding-v4.0.6-node-v137-linux-x64/lzma_native.node'\nRequire stack:\n- /tmp/sk-registry-tLsECZ/node_modules/lzma-native/index.js\n- /tmp/sk-registry-tLsECZ/node_modules/decompress-tarxz/index.js\n- /tmp/sk-registry-tLsECZ/node_modules/speedtest-net/index.js\n- /tmp/sk-registry-tLsECZ/node_modules/signalk-speedtest/index.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-providers.js\n- /home/runner/work/signalk-plugin-registry-1/signalk-plugin-registry-1/dist/test-harness/detect-sandboxed.js",
         "activates": false,
         "activates_without_config": false,
         "detected_providers": [],
@@ -41945,10 +42103,10 @@
     },
     "1.2.2": {
       "server@stable": {
-        "tested": "2026-12-04T03:03:28.726Z",
+        "tested": "2026-12-27T08:36:40.874Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -42941,10 +43099,10 @@
   "sailracer-signalk-plugin": {
     "1.0.2": {
       "server@stable": {
-        "tested": "2026-12-04T03:07:07.979Z",
+        "tested": "2026-12-27T08:39:18.065Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -48569,10 +48727,10 @@
     },
     "1.0.11": {
       "server@stable": {
-        "tested": "2026-12-04T03:06:34.280Z",
+        "tested": "2026-12-27T08:38:39.118Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -52395,6 +52553,44 @@
         ],
         "test_status": "passing"
       }
+    },
+    "2.2.1": {
+      "server@stable": {
+        "tested": "2026-12-27T08:33:27.340Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [
+          "emitPropertyValue"
+        ],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 95,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "passing"
+      }
     }
   },
   "signalk-garmin-race-timer-plugin": {
@@ -52518,6 +52714,45 @@
     "1.0.11": {
       "server@stable": {
         "tested": "2026-12-25T08:52:08.131Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [
+          "emitPropertyValue",
+          "off"
+        ],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 95,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "passing"
+      }
+    },
+    "1.0.12": {
+      "server@stable": {
+        "tested": "2026-12-27T08:32:46.807Z",
         "triggered_by": "plugin_version_change",
         "node_version": "24",
         "server_version": "2.38.2",
@@ -53437,10 +53672,10 @@
     },
     "0.1.2": {
       "server@stable": {
-        "tested": "2026-12-03T00:16:23.526Z",
-        "triggered_by": "server_version_change",
+        "tested": "2026-12-27T08:35:05.996Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -57784,10 +58019,10 @@
   "signalk-update": {
     "0.0.1": {
       "server@stable": {
-        "tested": "2026-12-03T00:16:49.936Z",
-        "triggered_by": "server_version_change",
+        "tested": "2026-12-27T08:35:47.536Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -63408,10 +63643,10 @@
     },
     "0.10.0-beta": {
       "server@stable": {
-        "tested": "2026-12-04T03:04:49.162Z",
+        "tested": "2026-12-27T08:37:51.690Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -65960,10 +66195,10 @@
     },
     "1.3.3": {
       "server@stable": {
-        "tested": "2026-12-04T03:06:07.982Z",
+        "tested": "2026-12-27T08:38:52.954Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -66880,6 +67115,45 @@
     "0.8.0": {
       "server@stable": {
         "tested": "2026-12-25T08:50:56.491Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [
+          "get",
+          "emitPropertyValue"
+        ],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": false,
+        "tests_runnable": false,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 75,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "not-runnable"
+      }
+    },
+    "0.8.1": {
+      "server@stable": {
+        "tested": "2026-12-27T08:34:06.862Z",
         "triggered_by": "plugin_version_change",
         "node_version": "24",
         "server_version": "2.38.2",
@@ -68650,10 +68924,10 @@
     },
     "1.2.2": {
       "server@stable": {
-        "tested": "2026-12-04T03:06:06.063Z",
+        "tested": "2026-12-27T08:38:22.778Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -73911,10 +74185,10 @@
     },
     "0.4.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:06:52.836Z",
+        "tested": "2026-12-27T08:39:09.634Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -78164,6 +78438,42 @@
         ],
         "test_status": "passing"
       }
+    },
+    "0.3.2": {
+      "server@stable": {
+        "tested": "2026-12-27T08:33:53.708Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": true,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 95,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "passing"
+      }
     }
   },
   "signalk-to-boating": {
@@ -78691,10 +79001,10 @@
     },
     "0.2.0": {
       "server@stable": {
-        "tested": "2026-12-03T00:15:45.787Z",
-        "triggered_by": "server_version_change",
+        "tested": "2026-12-27T08:34:49.080Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -94944,10 +95254,10 @@
     },
     "1.3.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:01:07.199Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-12-27T08:35:53.124Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -97805,6 +98115,43 @@
     "0.15.1": {
       "server@stable": {
         "tested": "2026-12-23T08:35:10.652Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 100,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "passing"
+      }
+    },
+    "0.16.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:32:03.992Z",
         "triggered_by": "plugin_version_change",
         "node_version": "24",
         "server_version": "2.38.2",
@@ -102172,10 +102519,10 @@
   "signalk-seatask": {
     "1.0.0": {
       "server@stable": {
-        "tested": "2026-12-03T00:16:02.036Z",
-        "triggered_by": "server_version_change",
+        "tested": "2026-12-27T08:34:49.818Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -105390,10 +105737,10 @@
     },
     "0.1.15": {
       "server@stable": {
-        "tested": "2026-12-04T03:05:41.722Z",
+        "tested": "2026-12-27T08:38:08.599Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -107695,10 +108042,10 @@
     },
     "0.2.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:06:30.896Z",
+        "tested": "2026-12-27T08:38:49.786Z",
         "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -108376,10 +108723,10 @@
     },
     "0.5.0": {
       "server@stable": {
-        "tested": "2026-12-04T03:01:16.206Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-12-27T08:36:07.469Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -109352,6 +109699,48 @@
     "0.15.0": {
       "server@stable": {
         "tested": "2026-12-26T08:26:50.217Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [
+          "post",
+          "use",
+          "_router",
+          "get"
+        ],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 100,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "passing"
+      }
+    },
+    "0.18.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:32:08.994Z",
         "triggered_by": "plugin_version_change",
         "node_version": "24",
         "server_version": "2.38.2",
@@ -110869,6 +111258,45 @@
         ],
         "test_status": "passing"
       }
+    },
+    "0.8.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:31:53.536Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [
+          "resources"
+        ],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 95,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "has-providers",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "passing"
+      }
     }
   },
   "signalk-sunset": {
@@ -111749,10 +112177,10 @@
   "openmeteo-signalk": {
     "0.1.1": {
       "server@stable": {
-        "tested": "2026-12-04T03:03:13.823Z",
-        "triggered_by": "plugin_version_change",
+        "tested": "2026-12-27T08:36:14.408Z",
+        "triggered_by": "stale",
         "node_version": "24",
-        "server_version": "2.38.0",
+        "server_version": "2.38.2",
         "installs": true,
         "loads": true,
         "activates": true,
@@ -114164,6 +114592,43 @@
         ],
         "test_status": "passing"
       }
+    },
+    "0.1.7": {
+      "server@stable": {
+        "tested": "2026-12-27T08:32:04.503Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 100,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "passing"
+      }
     }
   },
   "signalk-harmonie-grib-downloader": {
@@ -114427,6 +114892,43 @@
         ],
         "test_status": "passing"
       }
+    },
+    "0.1.1": {
+      "server@stable": {
+        "tested": "2026-12-27T08:33:47.768Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": true,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 100,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "passing"
+      }
     }
   },
   "signalk-diesel-heater": {
@@ -114469,6 +114971,42 @@
     "0.3.0": {
       "server@stable": {
         "tested": "2026-12-26T08:28:37.602Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 95,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "passing"
+      }
+    },
+    "0.4.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:33:31.849Z",
         "triggered_by": "plugin_version_change",
         "node_version": "24",
         "server_version": "2.38.2",
@@ -114581,6 +115119,45 @@
         ],
         "test_status": "passing"
       }
+    },
+    "0.2.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:33:59.580Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [
+          "_router",
+          "use"
+        ],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 95,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "passing"
+      }
     }
   },
   "signalk-brimvord": {
@@ -114655,6 +115232,86 @@
           "has-changelog"
         ],
         "test_status": "not-runnable"
+      }
+    }
+  },
+  "signalk-gangway-ais": {
+    "1.0.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:34:03.788Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": true,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": false,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 95,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "tested",
+          "npm-audit-ok",
+          "has-changelog"
+        ],
+        "test_status": "passing"
+      }
+    }
+  },
+  "signalk-shipkeeper": {
+    "0.9.0": {
+      "server@stable": {
+        "tested": "2026-12-27T08:35:50.754Z",
+        "triggered_by": "plugin_version_change",
+        "node_version": "24",
+        "server_version": "2.38.2",
+        "installs": true,
+        "loads": true,
+        "activates": true,
+        "activates_without_config": true,
+        "detected_providers": [
+          "resources"
+        ],
+        "unstubbed_accesses": [],
+        "has_schema": true,
+        "has_own_tests": true,
+        "own_tests_pass": false,
+        "tests_runnable": true,
+        "has_install_scripts": false,
+        "has_changelog": true,
+        "has_screenshots": true,
+        "held_back_core_deps": [],
+        "legacy_deps": [],
+        "audit_critical": 0,
+        "audit_high": 0,
+        "audit_moderate": 0,
+        "composite": 70,
+        "badges": [
+          "compatible",
+          "loads",
+          "activates",
+          "has-providers",
+          "tests-failing",
+          "npm-audit-ok",
+          "has-changelog",
+          "has-screenshots"
+        ],
+        "test_status": "failing"
       }
     }
   }
